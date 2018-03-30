@@ -3,8 +3,17 @@ Welcome to the Simple-Login-And-Registration-use-Parse wiki!
 Hello,
 
 Simple Login And Registration use back4app.com
+
+***
+
 Register in back4app.com and create your app.
+
+***
+
 You need instal Cocoa Touch and in pod file add pod 'Parse' and install this.
+
+***
+
 Copy your applicationId and clientKey. Change this data in appDelegate:
 
 `func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
